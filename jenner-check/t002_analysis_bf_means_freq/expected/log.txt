@@ -1,0 +1,47 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA SST091113_raw
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote SST091113_raw (40 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA SST091113_analytic_file
+
+
+NOTE: Read 40 rows from SST091113_raw.
+NOTE: Wrote SST091113_analytic_file (40 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What are mean values for the variable of Time for the state in the descending order?.
+NOTE: Option TITLE2 changed to Rationale: This should help find the state with the slowest swim times so the swim clubs might have better plans for improving the swim times for certain states with slower swim times..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, we can find the state of Nevada has the longest swim time, where the state of West Virginia has the shortest swim time..
+NOTE: Option FOOTNOTE2 changed to Moreover, by using the _FREQ_ in the id statement for the temp sorted data file,  we can discover that the first seven states with the longest swim times have fewer swimmers for the competition..
+NOTE: Option FOOTNOTE3 changed to Further analysis to look for geographic patterns is associated with the swim times, given the states with higher mean swim times, for example, the state of Nevada is in desert so the state might be short for water resources, building the swim pools would become expensive and having less swim pools for the senior to practice swim thereafter..
+NOTE: PROC MEANS
+NOTE: Output dataset SST091113_analytic_file_temp has 22 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=SST091113_analytic_file_temp
+
+NOTE: Read 22 rows from SST091113_analytic_file_temp.
+NOTE: Wrote SST091113_analytic_file_temp (22 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=SST091113_analytic_file_temp
+
+NOTE: PROC PRINT completed: 21 observations printed, 1 variables
+NOTE: Option TITLE changed to Research Question: How does the distribution of Time for swimmers comparing in 2009, 2011 and 2013?.
+NOTE: Option TITLE2 changed to Rationale: This would help inform whether there is the improvement of the swim time over the years..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, we can find that the distribution of swim time was improved in 2013..
+NOTE: Option FOOTNOTE2 changed to However the swim time in 2011 was the slowest overall, one of the reasons was the maximum swim time in 2011 is much longer than in 2009 and 2013, the data distribution had a higher skewed profile in 2009..
+NOTE: Option FOOTNOTE3 changed to In addition, more analysis is needed for research of the correlation between swim time and economics situation in the country between the years of 2009 and 2011. For example, if the US house and stock market crashed in 2007~2009 were related to the swim time..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question: How many the swimmers are in each state?.
+NOTE: Option TITLE2 changed to Rationale: This would help determine which states have larger groups of swimmers so the swim clubs might have a better funding for future..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, the states of CA, TX and OH have the largest groups of swimmers in total three competition years..
+NOTE: Option FOOTNOTE2 changed to Though the state of CA has the largest groups of swimmers in the competition during the years, the swimmers from CA were dropped significantly in 2013, further analysis is needed to determine if some improvements for the swimmers and swim club for the state of CA..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-19T02:53:30.233194Z",
+  "_captured_run_id": "r_8777c3e237994ad282a06b973ffc4479",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote SST091113_analytic_file (40 rows, 18 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

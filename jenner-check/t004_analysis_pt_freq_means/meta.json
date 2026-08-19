@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_analysis_pt_freq_means",
+  "source_file": "STAT6250-01_w17-team-8_project1_data_analysis_by_PT.sas",
+  "source_blob_sha": "61c703ea2cef6d0d21787fb0331221b2f104fcf1",
+  "source_commit": "02dcc0d9e2beed719a1caadef2795cf8896e1033",
+  "notes": "Team member PT's three research questions: PROC FREQ on Age, PROC FREQ on Gender (overall and with a firstobs=2/obs=200 subset), and PROC MEANS min/max across all ten Split_1..Split_10 variables, verbatim; the OS-dependent %setup %include macro is dropped in favor of building SST091113_analytic_file once in autoexec.sas, and multi-line title/footnote strings are joined onto single lines."
+}

@@ -1,0 +1,90 @@
+                  Research: question: what is the Frequency age of the competitor for all three years?
+        Rationale: I used above coding to calculating the weight of each age to calculationing the average age.
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+Age    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+53             1      2.50            1         2.50
+54             1      2.50            2         5.00
+56             1      2.50            3         7.50
+57             1      2.50            4        10.00
+58             1      2.50            5        12.50
+59             3      7.50            8        20.00
+60             1      2.50            9        22.50
+61             1      2.50           10        25.00
+62             3      7.50           13        32.50
+63             2      5.00           15        37.50
+64             1      2.50           16        40.00
+65             1      2.50           17        42.50
+66             2      5.00           19        47.50
+67             1      2.50           20        50.00
+69             2      5.00           22        55.00
+70             2      5.00           24        60.00
+71             1      2.50           25        62.50
+72             1      2.50           26        65.00
+73             1      2.50           27        67.50
+74             1      2.50           28        70.00
+75             1      2.50           29        72.50
+76             3      7.50           32        80.00
+78             2      5.00           34        85.00
+81             3      7.50           37        92.50
+84             1      2.50           38        95.00
+85             1      2.50           39        97.50
+88             1      2.50           40       100.00
+
+This step  can show the frequency of each year, this may help me to see the distribution of ages, result shows that it has kind of normal distribution
+However from this analysis I am calculating three years average I may need to calculate it for each year also to see if the average increased?
+Future analysis can be compareing average of age for each year to see if the average increased?
+                 Research question:compare the gender ratio of swimmers in 2009 to overall three years?
+                          Rationale: I wan to analysis the bias of this report on one gender.
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+Gender    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                16     40.00           16        40.00
+1                24     60.00           40       100.00
+
+This step showing the ratio of gender in 2009 and compare it in total three years, we can see the ratio has not a major changes
+If one gander has a significat differant so the result has bias and we can not valiate it for miniority gender
+Future analysis can be calculating the gender ratio for each three years and see if gender ratio changes by changing the average age?
+                 Research question:compare the gender ratio of swimmers in 2009 to overall three years?
+                          Rationale: I wan to analysis the bias of this report on one gender.
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+Gender    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                15     38.46           15        38.46
+1                24     61.54           39       100.00
+
+This step showing the ratio of gender in 2009 and compare it in total three years, we can see the ratio has not a major changes
+If one gander has a significat differant so the result has bias and we can not valiate it for miniority gender
+Future analysis can be calculating the gender ratio for each three years and see if gender ratio changes by changing the average age?
+                     Research question:Is there any difference between Splits in their Min and Max?
+Rational: I wanted to see if the time changing from first slipt to the last one(get tired or if they speed up to win the game?)
+
+                                                  The MEANS Procedure
+
+ Variable     Minimum     Maximum
+ --------------------------------
+ Split_1           29         105
+ Split_2           31         105
+ Split_3           31         105
+ Split_4           31         117
+ Split_5           32         117
+ Split_6           32         120
+ Split_7           32         117
+ Split_8           33         117
+ Split_9           34         117
+ Split_10          33         117
+ --------------------------------
+
+
+Min. and Max. of each split can show if it is increasing by time or if they kept they energy for last split
+This will clarify the hardest split for competitors, I can see the best Min. id for Split 1 and 10 but Max. increases
+Future analysis can be comparing the shortest Split time of three years to see if has same incresing/decraesing of age average

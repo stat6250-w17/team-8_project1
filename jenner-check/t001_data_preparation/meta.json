@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "STAT6250-01_w17-team-8_project1_data_preparation.sas",
+  "source_blob_sha": "be5a9f2d603e540221e2daec7e6aefced2414428",
+  "source_commit": "02dcc0d9e2beed719a1caadef2795cf8896e1033",
+  "notes": "PROC FORMAT + retain/keep DATA step that builds SST091113_analytic_file, unmodified from the original; the PROC HTTP + PROC IMPORT fetch of sst091113_edited.xls is replaced with a 40-row inlined DATALINES excerpt of the same public Senior Swim Times dataset (Doane, JSE v22n1) sampled to cover all 3 competition years, both genders, all 8 age groups, and 21 states."
+}

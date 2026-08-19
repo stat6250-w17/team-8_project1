@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_iw_means",
+  "source_file": "STAT6250-01_w17-team-8_project1_data_analysis_by_IW.sas",
+  "source_blob_sha": "ef8dd6aa3ae7200c16278c3c734f2fd64fbd68e1",
+  "source_commit": "02dcc0d9e2beed719a1caadef2795cf8896e1033",
+  "notes": "Team member IW's three PROC MEANS research questions (Time distribution by AgeGrp; Time by Year*Gender; Split_1/Split_10 mean+std for top-5 finishers) verbatim, with the original's 'mediam' typo in the second PROC MEANS statistics list corrected to 'median'; the OS-dependent %setup %include macro is dropped in favor of building SST091113_analytic_file once in autoexec.sas, and multi-line title/footnote strings are joined onto single lines."
+}
