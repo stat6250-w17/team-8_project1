@@ -1,0 +1,30 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT Age defined (3 ranges).
+NOTE: FORMAT seed defined (1 ranges).
+NOTE: DATA SST091113_raw
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote SST091113_raw (40 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=SST091113_raw
+
+NOTE: Read 40 rows from SST091113_raw.
+NOTE: Wrote _null_ (40 rows, 21 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA SST091113_analytic_file
+
+
+NOTE: Read 40 rows from SST091113_raw.
+NOTE: Wrote SST091113_analytic_file (40 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=SST091113_analytic_file
+
+NOTE: PROC PRINT completed: 10 observations printed, 18 variables

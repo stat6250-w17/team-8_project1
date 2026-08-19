@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA SST091113_raw
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote SST091113_raw (40 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA SST091113_analytic_file
+
+
+NOTE: Read 40 rows from SST091113_raw.
+NOTE: Wrote SST091113_analytic_file (40 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What was the distribution of time in each age group?.
+NOTE: Option TITLE2 changed to Rationale: I can compare range, minimum and maximum time and other statistics for each age group (50-54, 55-59)..
+NOTE: Option FOOTNOTE1 changed to The minimum and quartile distribution of time by each group shows the expected outcome, i.e. time taken to compete increases with the age of the athlete..
+NOTE: Option FOOTNOTE2 changed to However, the range and the maximum time show that Age Group 3 (60-64 year old) took the longest time range among its participants, which can be attributed the higher number of contestents in this age group in comparison to other age groups..
+NOTE: Option FOOTNOTE3 changed to Further analysis can be done on Age Group 8 as this group has only 23 contentents, but has a higher time range comparative to other age groups.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question: What is the distribution of time in each gender group in each year?.
+NOTE: Option TITLE2 changed to Rationale: I can compare how minimum, maximum and percentile values are different in each year among men versus women..
+NOTE: Option FOOTNOTE1 changed to Over 3 years of the meet, median times of athletes have decreased perhaps due to an improvement in training..
+NOTE: Option FOOTNOTE2 changed to However, the lowest time recorded for both male and female atheletes have increased over the 3 years of the meet..
+NOTE: Option FOOTNOTE3 changed to Further analysis could be conducted on the decreasing number of athlete participation in 2013 in comparison to previous years..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question: What is the average and standard deviation in split_1 and split_10 times for swimmers who achieved top 5 places in each gender?.
+NOTE: Option TITLE2 changed to Rationale: This shows how a group of swimmers (here the group is based on position) strategize his/her race depending on the progression..
+NOTE: Option FOOTNOTE1 changed to The output produced for those on the top 5 positions shows that male participants who won 1st and 2nd places have the same standard deviation while this is true for female particpants who won 3rd and 4th places..
+NOTE: Option FOOTNOTE2 changed to Female atheletes in 1st place seem to have the highest deviation from mean times for split 1 and 10..
+NOTE: Option FOOTNOTE3 changed to Further analysis can be performed on split 1 and 10 times for contestants in the bottom 5 positions, so comparisons could be done on all contestants..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA SST091113_raw
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote SST091113_raw (40 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA SST091113_analytic_file
+
+
+NOTE: Read 40 rows from SST091113_raw.
+NOTE: Wrote SST091113_analytic_file (40 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research: question: what is the Frequency age of the competitor for all three years?.
+NOTE: Option TITLE2 changed to Rationale: I used above coding to calculating the weight of each age to calculationing the average age..
+NOTE: Option FOOTNOTE changed to This step  can show the frequency of each year, this may help me to see the distribution of ages, result shows that it has kind of normal distribution.
+NOTE: Option FOOTNOTE2 changed to However from this analysis I am calculating three years average I may need to calculate it for each year also to see if the average increased?.
+NOTE: Option FOOTNOTE3 changed to Future analysis can be compareing average of age for each year to see if the average increased?.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research question:compare the gender ratio of swimmers in 2009 to overall three years?.
+NOTE: Option TITLE2 changed to Rationale: I wan to analysis the bias of this report on one gender..
+NOTE: Option FOOTNOTE1 changed to This step showing the ratio of gender in 2009 and compare it in total three years, we can see the ratio has not a major changes.
+NOTE: Option FOOTNOTE2 changed to If one gander has a significat differant so the result has bias and we can not valiate it for miniority gender.
+NOTE: Option FOOTNOTE3 changed to Future analysis can be calculating the gender ratio for each three years and see if gender ratio changes by changing the average age?.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research question:Is there any difference between Splits in their Min and Max?.
+NOTE: Option TITLE2 changed to Rational: I wanted to see if the time changing from first slipt to the last one(get tired or if they speed up to win the game?).
+NOTE: Option FOOTNOTE1 changed to Min. and Max. of each split can show if it is increasing by time or if they kept they energy for last split.
+NOTE: Option FOOTNOTE2 changed to This will clarify the hardest split for competitors, I can see the best Min. id for Split 1 and 10 but Max. increases.
+NOTE: Option FOOTNOTE3 changed to Future analysis can be comparing the shortest Split time of three years to see if has same incresing/decraesing of age average.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-19T02:53:18.452732Z",
+  "_captured_run_id": "r_1f786c06be7b4183bd9f334af6f5308e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset SST091113_analytic_file_temp has 22 observations and 5 variables.",
+    "NOTE: PROC PRINT completed: 21 observations printed, 1 variables",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

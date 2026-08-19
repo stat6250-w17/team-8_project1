@@ -1,0 +1,109 @@
+        Research Question: What are mean values for the variable of Time for the state in the descending order?
+Rationale: This should help find the state with the slowest swim times so the swim clubs might have better plans for improving the swim times for certain states with slower swim times.
+
+
+State  _FREQ_            Time
+-----  ------  --------------
+DE          1          978.16
+VT          1          885.69
+OH          4        769.2475
+VA          2         758.075
+DC          4         706.485
+NM          1           681.6
+SC          1          670.21
+WI          2          609.62
+TX          2         599.975
+IL          3  571.7566666667
+CA          6  544.1733333333
+FL          2         529.755
+NC          2          520.35
+AZ          1          519.72
+MT          1          494.47
+AL          1          488.48
+RI          1           464.9
+MD          1          450.63
+NH          1          436.38
+KY          2          430.52
+PA          1          360.38
+
+
+Based on the above output, we can find the state of Nevada has the longest swim time, where the state of West Virginia has the shortest swim time.
+Moreover, by using the _FREQ_ in the id statement for the temp sorted data file,  we can discover that the first seven states with the longest swim times have fewer swimmers for the competition.
+Further analysis to look for geographic patterns is associated with the swim times, given the states with higher mean swim times, for example, the state of Nevada is in desert so the state might be short for water resources, building the swim pools would become expensive and having less swim pools for the senior to practice swim thereafter.
+          Research Question: How does the distribution of Time for swimmers comparing in 2009, 2011 and 2013?
+          Rationale: This would help inform whether there is the improvement of the swim time over the years.
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : Time
+
+                        N
+              Year    Obs      Minimum      Lower Quartile       Median      Upper Quartile       Maximum
+              -------------------------------------------------------------------------------------------
+              2009     21      317.160             458.950      533.840             691.450      1137.500
+              2011      8      484.930             491.630      628.090             795.290       885.690
+              2013     11      360.380             459.010      574.420             693.350       760.630
+              -------------------------------------------------------------------------------------------
+
+
+Based on the above output, we can find that the distribution of swim time was improved in 2013.
+However the swim time in 2011 was the slowest overall, one of the reasons was the maximum swim time in 2011 is much longer than in 2009 and 2013, the data distribution had a higher skewed profile in 2009.
+In addition, more analysis is needed for research of the correlation between swim time and economics situation in the country between the years of 2009 and 2011. For example, if the US house and stock market crashed in 2007~2009 were related to the swim time.
+                              Research Question: How many the swimmers are in each state?
+Rationale: This would help determine which states have larger groups of swimmers so the swim clubs might have a better funding for future.
+
+                                                   The FREQ Procedure
+
+Table of State by Year
+
+Frequency
+
+State |      2009 |      2011 |      2013 |      Total
+------+-----------+-----------+-----------+-----------
+AL    |         0 |         0 |         1 |          1
+------+-----------+-----------+-----------+-----------
+AZ    |         1 |         0 |         0 |          1
+------+-----------+-----------+-----------+-----------
+CA    |         6 |         0 |         0 |          6
+------+-----------+-----------+-----------+-----------
+DC    |         1 |         2 |         1 |          4
+------+-----------+-----------+-----------+-----------
+DE    |         1 |         0 |         0 |          1
+------+-----------+-----------+-----------+-----------
+FL    |         0 |         2 |         0 |          2
+------+-----------+-----------+-----------+-----------
+IL    |         1 |         0 |         2 |          3
+------+-----------+-----------+-----------+-----------
+KY    |         1 |         1 |         0 |          2
+------+-----------+-----------+-----------+-----------
+MD    |         1 |         0 |         0 |          1
+------+-----------+-----------+-----------+-----------
+MT    |         1 |         0 |         0 |          1
+------+-----------+-----------+-----------+-----------
+NC    |         2 |         0 |         0 |          2
+------+-----------+-----------+-----------+-----------
+NH    |         1 |         0 |         0 |          1
+------+-----------+-----------+-----------+-----------
+NM    |         0 |         1 |         0 |          1
+------+-----------+-----------+-----------+-----------
+OH    |         2 |         0 |         2 |          4
+------+-----------+-----------+-----------+-----------
+PA    |         0 |         0 |         1 |          1
+------+-----------+-----------+-----------+-----------
+RI    |         1 |         0 |         0 |          1
+------+-----------+-----------+-----------+-----------
+SC    |         1 |         0 |         0 |          1
+------+-----------+-----------+-----------+-----------
+TX    |         0 |         1 |         1 |          2
+------+-----------+-----------+-----------+-----------
+VA    |         1 |         0 |         1 |          2
+------+-----------+-----------+-----------+-----------
+VT    |         0 |         1 |         0 |          1
+------+-----------+-----------+-----------+-----------
+WI    |         0 |         0 |         2 |          2
+------+-----------+-----------+-----------+-----------
+Total |        21 |         8 |        11 |         40
+
+
+Based on the above output, the states of CA, TX and OH have the largest groups of swimmers in total three competition years.
+Though the state of CA has the largest groups of swimmers in the competition during the years, the swimmers from CA were dropped significantly in 2013, further analysis is needed to determine if some improvements for the swimmers and swim club for the state of CA.

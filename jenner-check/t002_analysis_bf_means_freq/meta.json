@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_bf_means_freq",
+  "source_file": "STAT6250-01_w17-team-8_project1_data_analysis_by_BF.sas",
+  "source_blob_sha": "7f8f213a7b5acb8162d8d29a24e0da92e0dc8b27",
+  "source_commit": "02dcc0d9e2beed719a1caadef2795cf8896e1033",
+  "notes": "Team member BF's three research questions on mean/quartile Time by state and year, and a State*Year PROC FREQ crosstab, verbatim; the OS-dependent %setup %include macro is dropped in favor of building SST091113_analytic_file once in autoexec.sas, and each multi-line title/footnote string is joined onto a single line."
+}
